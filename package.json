@@ -28,6 +28,6 @@
     "typescript": "7.0.2"
   },
   "allowScripts": {
-    "electron@43.8.12": true
+    "electron@45.4.1": true
   }
 }
