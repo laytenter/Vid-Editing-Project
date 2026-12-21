@@ -23,9 +23,9 @@
     "electron-store": "8.2.0"
   },
   "devDependencies": {
-    "@types/node": "26.6.6",
-    "electron": "45.4.1",
-    "typescript": "7.0.2"
+    "@types/node": "26.6.12",
+    "electron": "45.8.2",
+    "typescript": "7.1.2"
   },
   "allowScripts": {
     "electron@45.4.1": true
